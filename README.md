@@ -1,5 +1,4 @@
-# 💪 Stren
-
+# workout - software
 > **Treine. Evolua. Conecte.**
 
 O **Stren** é um SaaS em desenvolvimento voltado para o universo fitness, criado para conectar alunos e personal trainers em uma plataforma de acompanhamento de treinos, evolução física e organização de rotinas de treino e dieta.
